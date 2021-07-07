@@ -4,14 +4,14 @@
 
 <code>docker run -p 8090:8090 -p 3002:3002 -p 3003:3003 --env ADMIN_PASSWORD=choose_admin_password --env GAMESERVER_PASSWORD=choose_gameserver_password jakapps/player-router:2.1.2</code>
 
-Env vars:
+## Env vars
 
 <code>ADMIN_PASSWORD</code> Set a password for the admin account (default admin123).
-<code>GAMESERVER_ACCOUNT</code> Set a password for the game server account (default gameserver123).
+<br /><code>GAMESERVER_ACCOUNT</code> Set a password for the game server account (default gameserver123).
 
 The default passwords are fine for local testing environments but obviously should not be used for production.
 
-Ports:
+### Ports
 
 <code>8090</code> Exposes REST endpoints for game clients to query.</br>
 <code>3002</code> Exposes websocket server for gameservers to connect to.</br>
