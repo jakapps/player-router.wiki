@@ -4,9 +4,7 @@ Player Router is a game server discovery and player load balancing tool for you 
 
 It it desinged to be infratructure and container orchestration agnostic, in order to simplify your game server deployments as much as possible.
 
-<img src="media/player_router_arch_overview.jpg" />
-
-[[/media/player_router_arch_overview.jpg]]
+[[media/player_router_arch_overview.jpg]]
 
 ## Usage Overview
 
