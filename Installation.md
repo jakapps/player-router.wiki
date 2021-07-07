@@ -2,7 +2,9 @@
 
 ## Deploy Player Router server
 
-<code>docker run -p 8090:8090 -p 3002:3002 -p 3003:3003 --env ADMIN_PASSWORD=choose_admin_password --env GAMESERVER_PASSWORD=choose_gameserver_password jakapps/player-router:2.1.2</code>
+```
+docker run -p 8090:8090 -p 3002:3002 -p 3003:3003 --env ADMIN_PASSWORD=choose_admin_password --env GAMESERVER_PASSWORD=choose_gameserver_password jakapps/player-router:2.1.2
+```
 
 ### Env vars
 
