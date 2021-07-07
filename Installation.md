@@ -12,7 +12,7 @@
 | :exclamation: The default passwords are fine for local testing environments but should not be used for production. |
 | -----------------------------------------------------------------------------------------------------------------------------|
 
-| :information_source: The admin and gameserver accounts are currently functionally identical, however this is intended to change in the future |
+| :information_source: The admin and gameserver accounts are currently functionally identical, however this is intended to change in the future. |
 | -------- |
 
 You should use the gameserver account to connect your gameservers to Player Router, and the admin account to connect via the console. 
