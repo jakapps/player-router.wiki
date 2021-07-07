@@ -6,8 +6,8 @@
 
 ### Env vars
 
-<code>ADMIN_PASSWORD</code> Set a password for the admin account (default admin123).
-<br /><code>GAMESERVER_ACCOUNT</code> Set a password for the game server account (default gameserver123).
+<code>ADMIN_PASSWORD</code> Sets a password for the admin account (default admin123).
+<br /><code>GAMESERVER_ACCOUNT</code> Sets a password for the game server account (default gameserver123).
 
 | :exclamation: The default passwords are fine for local testing environments but should not be used for production. |
 | -----------------------------------------------------------------------------------------------------------------------------|
