@@ -2,6 +2,16 @@
 
 ## Deploy Player Router server
 
+<code>docker run -p 8090:8090 -p 3002:3002 -p 3003:3003 --env ADMIN_PASSWORD=choose_admin_password --env GAMESERVER_PASSWORD=choose_gameserver_password jakapps/player-router:2.1.1</code>
+
+You should pass your desired passwords for both the admin and gameserver accounts, otherwise default passwords will be assigned (admin123 and gameserver123 respectively). The default passwords are fine for local testing environments but obviously should not be used for production.
+
+Ports:
+
+<code>8090</code> Exposes REST endpoints for game clients to query.</br>
+<code>3002</code> Exposes websocket server for gameservers to connect to.</br>
+<code>3003</code> Exposes websocket server for console client to connect to. Only needed if you intend to use the console.
+
 ## Implement the Javascript SDK within your game server
 
 ## (Optional) Add the Console to your deployment
