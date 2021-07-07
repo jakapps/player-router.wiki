@@ -10,6 +10,7 @@
 <br /><code>GAMESERVER_ACCOUNT</code> Set a password for the game server account (default gameserver123).
 
 | :excalmation: The default passwords are fine for local testing environments but obviously should not be used for production. |
+| -----------------------------------------------------------------------------------------------------------------------------|
 
 ### Ports
 
