@@ -6,6 +6,8 @@ It it desinged to be infratructure and container orchestration agnostic, in orde
 
 <img src="media/player_router_arch_overview.jpg" />
 
+[[media/player_router_arch_overview.jpg]]
+
 ## Usage Overview
 
 Each of your game servers will each connect to the Player Router server via the javsacript SDK (which internally will use a websocket connection).
