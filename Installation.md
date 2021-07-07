@@ -2,9 +2,14 @@
 
 ## Deploy Player Router server
 
-<code>docker run -p 8090:8090 -p 3002:3002 -p 3003:3003 --env ADMIN_PASSWORD=choose_admin_password --env GAMESERVER_PASSWORD=choose_gameserver_password jakapps/player-router:2.1.1</code>
+<code>docker run -p 8090:8090 -p 3002:3002 -p 3003:3003 --env ADMIN_PASSWORD=choose_admin_password --env GAMESERVER_PASSWORD=choose_gameserver_password jakapps/player-router:2.1.2</code>
 
-You should pass your desired passwords for both the admin and gameserver accounts, otherwise default passwords will be assigned (admin123 and gameserver123 respectively). The default passwords are fine for local testing environments but obviously should not be used for production.
+Env vars:
+
+<code>ADMIN_PASSWORD</code> Set a password for the admin account (default admin123).
+<code>GAMESERVER_ACCOUNT</code> Set a password for the game server account (default gameserver123).
+
+The default passwords are fine for local testing environments but obviously should not be used for production.
 
 Ports:
 
