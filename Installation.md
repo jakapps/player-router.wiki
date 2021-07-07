@@ -9,8 +9,13 @@
 <code>ADMIN_PASSWORD</code> Set a password for the admin account (default admin123).
 <br /><code>GAMESERVER_ACCOUNT</code> Set a password for the game server account (default gameserver123).
 
-| :exclamation: The default passwords are fine for local testing environments but obviously should not be used for production. |
+| :exclamation: The default passwords are fine for local testing environments but should not be used for production. |
 | -----------------------------------------------------------------------------------------------------------------------------|
+
+| :information_source: The admin and gameserver accounts are currently functionally identical, however this is intended to change in the future |
+| -------- |
+
+You should use the gameserver account to connect your gameservers to Player Router, and the admin account to connect via the console. 
 
 ### Ports
 
