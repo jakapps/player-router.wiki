@@ -24,5 +24,8 @@ You should use the gameserver account to connect your gameservers to Player Rout
 </br><code>3003</code> Exposes websocket server for console client to connect to. Only needed if you intend to use the console.
 
 ## Implement the Javascript SDK within your game server
+```
+npm install --save player-router-js-sdk
+```
 
 ## (Optional) Add the Console to your deployment
