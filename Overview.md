@@ -6,7 +6,7 @@ It it desinged to be infratructure and container orchestration agnostic, in orde
 
 <img src="media/player_router_arch_overview.jpg" />
 
-[media/player_router_arch_overview.jpg]
+[[media/player_router_arch_overview.jpg]]
 
 ## Usage Overview
 
