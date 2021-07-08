@@ -30,4 +30,22 @@ You should use the gameserver account to connect your gameservers to Player Rout
 npm install --save player-router-js-sdk
 ```
 
+```typescript
+import { PlayerRouterSingleton } from "player-router-js-sdk";
+
+const config = {
+    playerRouterURL: ["your.player-router-server.com"],
+    gameServerURL: "this-game-server-url.com",
+    user: "gameserver",
+    password: "gameserver123",
+    labels: {
+        stage: "prod",
+        version: "1.0.0"
+    }
+};
+
+PlayerRouterSingleton.Setup(config);
+
+```
+
 ## (Optional) Add the Console to your deployment
