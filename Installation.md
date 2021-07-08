@@ -46,6 +46,10 @@ const config = {
 
 PlayerRouterSingleton.Setup(config);
 
+const updatePlayerCount = (playerCount: number) => {
+    PlayerRouterSingleton.Get().setPlayerCount(playerCount);
+};
+
 ```
 
 ## (Optional) Add the Console to your deployment
