@@ -53,3 +53,9 @@ const updatePlayerCount = (playerCount: number) => {
 ```
 
 ## (Optional) Add the Console to your deployment
+
+You can deploy your own console with:
+
+```
+docker run jakapps/player-router-console:1.0.0 -p 8080:8080
+```
