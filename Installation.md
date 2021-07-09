@@ -61,7 +61,10 @@ GET your.player-router-server.com/getGameServer?version=1.0.0
 Will return a non-full server with the highest number of players matching the label <code>{ version: "1.0.0" }</code>, with the following response body:
 
 ```json
-{"msg":"","gameServerURL":"this-game-server-url.com"}
+{
+"msg":"",
+"gameServerURL":"this-game-server-url.com"
+}
 ```
 
 If no matching servers are available, the following will be returned:
