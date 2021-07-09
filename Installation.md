@@ -62,8 +62,8 @@ Will return a non-full server with the highest number of players matching the la
 
 ```json
 {
-  "msg":"",
-  "gameServerURL":"this-game-server-url.com"
+  "msg": "",
+  "gameServerURL": "this-game-server-url.com"
 }
 ```
 
@@ -71,8 +71,8 @@ If no matching servers are available, the following will be returned:
 
 ```json
 {
-  "msg":"No game servers available",
-  "gameServerURL":""
+  "msg": "No game servers available",
+  "gameServerURL": ""
 }
 ```
 
