@@ -52,6 +52,8 @@ const updatePlayerCount = (playerCount: number) => {
 
 ```
 
+## Query Player Router from your game client
+
 ## (Optional) Add the Console to your deployment
 
 You can deploy your own console with:
