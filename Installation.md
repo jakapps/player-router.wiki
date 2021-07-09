@@ -54,6 +54,12 @@ const updatePlayerCount = (playerCount: number) => {
 
 ## 3 - Query Player Router from your game client
 
+```
+GET your.player-router-server.com/getGameServer?version=1.0.0
+```
+
+Will return a non-full server with the highest number of players matching the label <code>{ version: "1.0.0" }</code>.
+
 ## (Optional) Add the Console to your deployment
 
 You can deploy your own console with:
