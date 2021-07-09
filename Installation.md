@@ -1,6 +1,6 @@
 # Installation
 
-## Deploy Player Router server
+## 1 - Deploy Player Router server
 
 ```
 docker run -p 8090:8090 -p 3002:3002 -p 3003:3003 --env ADMIN_PASSWORD=choose_admin_password --env GAMESERVER_PASSWORD=choose_gameserver_password jakapps/player-router:2.1.2
@@ -25,7 +25,7 @@ You should use the gameserver account to connect your gameservers to Player Rout
 </br><code>3002</code> Exposes websocket server for gameservers to connect to.
 </br><code>3003</code> Exposes websocket server for console client to connect to. Only needed if you intend to use the console.
 
-## Implement the Javascript SDK within your game server
+## 2 - Implement the Javascript SDK within your game server
 ```
 npm install --save player-router-js-sdk
 ```
@@ -52,7 +52,7 @@ const updatePlayerCount = (playerCount: number) => {
 
 ```
 
-## Query Player Router from your game client
+## 3 - Query Player Router from your game client
 
 ## (Optional) Add the Console to your deployment
 
