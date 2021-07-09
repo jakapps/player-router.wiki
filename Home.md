@@ -1,6 +1,7 @@
 # Player Router
-
-<img src="https://img.shields.io/discord/863071506527682611?logo=discord&logoColor=white&style=for-the-badge" />
+<a href="https://discord.gg/TbvDbephpj">
+  <img src="https://img.shields.io/discord/863071506527682611?logo=discord&logoColor=white&style=for-the-badge" />
+</a>
 
 <br />
 <br />
