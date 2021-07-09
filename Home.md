@@ -17,7 +17,7 @@ Each of your game servers will each connect to the Player Router server via the 
 ## Console
 You may (optionally) use the console client to log into the Player Router server and view (in realtime) information about your game servers.
 
-[[https://github.com/jakapps/player-router/blob/master/media/player_router_console.jpg"]]
+[[https://github.com/jakapps/player-router/blob/master/media/player_router_console.jpg]]
 
 <br />
 <br />
