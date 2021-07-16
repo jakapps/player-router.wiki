@@ -27,3 +27,5 @@ Response body format is as follows:
     gameServerURL: string
 }
 ```
+
+# GET /getGameServers
