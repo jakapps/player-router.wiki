@@ -76,6 +76,8 @@ If no matching servers are available, the following will be returned:
 }
 ```
 
+More information about the <a href="">REST API</a>.
+
 ## (Optional) Add the Console to your deployment
 
 You can deploy your own console with:
