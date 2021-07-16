@@ -16,3 +16,14 @@ Eg:
 ```
 /getGameServer?foo=bar // Only returns a server with label 'foo' containing value 'bar'
 ```
+
+### Response body
+
+Response body format is as follows:
+
+```
+{
+    msg: string,
+    gameServerURL: string
+}
+```
