@@ -76,7 +76,7 @@ If no matching servers are available, the following will be returned:
 }
 ```
 
-More information about the <a href="">REST API</a>.
+More information about this endpoint on the <a href="https://github.com/jakapps/player-router/wiki/REST-API#get-getgameserver">REST API docs</a>.
 
 ## (Optional) Add the Console to your deployment
 
